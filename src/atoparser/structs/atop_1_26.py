@@ -445,7 +445,7 @@ class PerIntf(ctypes.Structure):
         ("scarrier", count_t),
         ("scompr", count_t),
         ("sfuture", count_t * 4),
-        ("speed", ctypes.c_long),
+        ("speed", ctypes.c_longlong),
         ("duplex", ctypes.c_char),
         ("cfuture", count_t * 4),
     ]

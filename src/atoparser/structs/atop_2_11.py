@@ -543,8 +543,8 @@ class CGGen(ctypes.Structure):
         ("namelen", ctypes.c_int),
         ("fullnamelen", ctypes.c_int),
         ("ifuture", ctypes.c_int * 4),
-        ("namehash", ctypes.c_long),
-        ("lfuture", ctypes.c_long * 4),
+        ("namehash", ctypes.c_longlong),
+        ("lfuture", ctypes.c_longlong * 4),
     ]
 
 
