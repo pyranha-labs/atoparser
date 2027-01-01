@@ -13,14 +13,17 @@ import ctypes
 # This helps with maintainability and cross-referencing.
 # pylint: disable=invalid-name
 
+# atop log files store these fields as 64-bit longs (written on Linux, LP64).
+# Use fixed-width types so the struct layout does not depend on the host
+# platform's long size (e.g. 4 bytes on 64-bit Windows, LLP64).
 # Definitions from time.h
-time_t = ctypes.c_long
+time_t = ctypes.c_longlong
 
 # Definitions from atop.h
 count_t = ctypes.c_longlong
 
 # Definitions from sys/types.h
-off_t = ctypes.c_long
+off_t = ctypes.c_longlong
 pid_t = ctypes.c_int
 
 

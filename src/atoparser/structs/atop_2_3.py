@@ -231,8 +231,8 @@ class PerIntf(ctypes.Structure):
         ("scompr", count_t),
         ("sfuture", count_t * 4),
         ("type", ctypes.c_char),
-        ("speed", ctypes.c_long),
-        ("speedp", ctypes.c_long),
+        ("speed", ctypes.c_longlong),
+        ("speedp", ctypes.c_longlong),
         ("duplex", ctypes.c_char),
         ("cfuture", count_t * 4),
     ]
@@ -365,8 +365,8 @@ class PerContainer(ctypes.Structure):
     """
 
     _fields_ = [
-        ("ctid", ctypes.c_ulong),
-        ("numproc", ctypes.c_ulong),
+        ("ctid", ctypes.c_ulonglong),
+        ("numproc", ctypes.c_ulonglong),
         ("system", count_t),
         ("user", count_t),
         ("nice", count_t),
